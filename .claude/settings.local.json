@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls packages/opencode/*.test.ts)",
+      "Bash(ls packages/opencode/src/**/*.test.ts)",
+      "Bash(git add:*)"
+    ]
+  }
+}
